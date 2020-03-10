@@ -2,18 +2,12 @@
 #### [Home](https://github.com/qoerc/qoerc.github.io/wiki)
 
 ## Building
-#### TODO
-#### TODO
-#### TODO
 
 ### Design
-#### TODO
-#### TODO
-#### TODO
-#### TODO
+#### [How to plan in depth](https://github.com/qoerc/qoerc.github.io/wiki/How-to-plan-in-depth)
 
 ### Mechanics
-#### TODO
+#### [Lifting Systems](https://github.com/qoerc/qoerc.github.io/wiki/Lifting-Systems)
 #### TODO
 
 ## Programming
