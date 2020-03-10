@@ -8,7 +8,6 @@
 
 ### Mechanics
 #### [Lifting Systems](https://github.com/qoerc/qoerc.github.io/wiki/Lifting-Systems)
-#### TODO
 
 ## Programming
 #### [Coding With FTC](https://github.com/qoerc/qoerc.github.io/wiki/Coding-With-FTC)
