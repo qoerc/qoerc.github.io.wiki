@@ -10,6 +10,8 @@
 #### [Lifting Systems](https://github.com/qoerc/qoerc.github.io/wiki/Lifting-Systems)
 
 ## Programming
+#### [Setting up Android Studio](https://github.com/qoerc/qoerc.github.io/wiki/Setting-up-Android-Studio)
+#### [Coding With Java](https://github.com/qoerc/qoerc.github.io/wiki/Coding-With-Java)
 #### [Coding With FTC](https://github.com/qoerc/qoerc.github.io/wiki/Coding-With-FTC)
 #### [How To: FTC Phones](https://github.com/qoerc/qoerc.github.io/wiki/How-To:-FTC-Phones)
 
