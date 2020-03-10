@@ -17,20 +17,11 @@
 #### TODO
 
 ## Programming
-#### TODO
-#### TODO
-#### TODO
-#### TODO
-#### TODO
+#### [Coding With FTC](https://github.com/qoerc/qoerc.github.io/wiki/Coding-With-FTC)
+#### [How To: FTC Phones](https://github.com/qoerc/qoerc.github.io/wiki/How-To:-FTC-Phones)
 
 ## 3D Modeling
-#### TODO
-#### TODO
-#### TODO
-#### TODO
-#### TODO
-#### TODO
+#### [A Simple Guide to Autodesk](https://github.com/qoerc/qoerc.github.io/wiki/A-Simple-Guide-To-Autodesk)
 
 ## 3D Printing
-#### TODO
-#### TODO
+#### [3D Printing Guide](https://github.com/qoerc/qoerc.github.io/wiki/3D-Printing-Guide)
