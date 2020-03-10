@@ -18,20 +18,28 @@
 While there are many other material types, the materials listed here are what you will find in the school.
 
 #### PLA
+
 ![Prusament PLA Jet Black Filament](https://files.catbox.moe/zezilf.jpg)
+
 PLA is the most common type of material used in 3D Printing. It is easy to print with and prints made from it can be extremely detailed. The downside to this though is that PLA isn't that durable. Since this is the case, PLA filament is ideal for artistic prints and prototyping.
 
 #### PETG
+
 ![Prusament PETG Carmine Red Filament](https://files.catbox.moe/gdjpn6.jpg)
+
 PETG is a flexible, durable material that is essentially the divine hybrid between PLA and ABS/ASA. Unlike ABS/ASA, PETG, while being almost as strong as two, is non-toxic and does not run in to many of the print issues that ABS/ASA does. In regards to PLA, PETG tends to ooze more so it's not viable for highly detailed prints but it can do pretty well when compared to ABS/ASA.
 
 #### BVOH
 **BVOH won't be used until the MMU2S Upgrade is purchased and installed as in order to use BVOH, multi-filament extrusion is a requirement.**
+
 ![Verbatim BVOH Soluble Support Filament](https://files.catbox.moe/vjv9fn.jpg)
+
 BVOH is a water-soluble support material that prints better than others. Due to it being a water-soluble material, BVOH is expensive (about $80 for 500g) so it should be used wisely. Using a soluble interface when printing with soluble supports is often wise as it allows for less of the material to be used by only adding soluble material where the print comes into contact with the supports. The downside to BVOH though is that it must be stored in a dry environment at all times due to its soluble nature.
 
 #### Cleaning Filament
+
 ![Inland 3D Printer Cleaning Filament](https://files.catbox.moe/ug7pv7.jpg)
+
 As the name implies, this filament is used to clean the nozzle. To use it, simply cut an appropriately sized strand of it and load it into the printer until it's gone.
 
 ### 3D Printing File Formats
@@ -40,7 +48,8 @@ As the name implies, this filament is used to clean the nozzle. To use it, simpl
 An STL file is a lossy file format that is widely used for rapid prototyping, 3D printing and computer-aided manufacturing.
 
 #### What is a 3MF?
-A 3MF file is is an XML-based data format designed for using additive manufacturing, including information about materials, colors, and other information that cannot be represented in the STL format. [See this video for a more detailed explanation](https://www.youtube.com/watch?v=BABdR9d8Cp4).
+A 3MF file is is an XML-based data format designed for using additive manufacturing, including information about materials, colors, and other information that cannot be represented in the STL format. 
+[See this video for a more detailed explanation](https://www.youtube.com/watch?v=BABdR9d8Cp4).
 
 ## Printing
 ***
